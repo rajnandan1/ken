@@ -112,7 +112,7 @@ report is consistent with the miss being specific to single-shot sessions.
 
 ## Install
 
-Node.js must be on your PATH for the two lifecycle hooks. Without it the skills
+Node.js must be on your PATH for ken's lifecycle hooks. Without it the skills
 still work, but the session-start hook does not run, so ken's rules do not load
 until you run `/ken` in that session.
 
