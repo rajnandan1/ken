@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ken: Thompson-mode discipline for AI coding agents</title>
+<meta name="description" content="ken puts Ken Thompson's systems discipline inside your AI coding agent. In the benchmark, the agent with ken rewrote 6 of 6 rotted functions; without ken, 0 of 6.">
+<meta property="og:title" content="ken: three patches, then a rewrite">
+<meta property="og:description" content="Ken Thompson's systems discipline inside your AI coding agent, with every rule sourced and every benchmark round published, misses included.">
+<meta property="og:url" content="https://ken.rajnandan.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<!-- build:header -->
+<main>
+
+<section class="sheet" aria-labelledby="hook">
+  <div class="evalbar" role="img" aria-label="Planted-rot functions rewritten: with ken 6 of 6, without ken 0 of 6">
+    <i></i><i></i><i></i><i></i><i></i><i></i>
+    <span class="eval-top">0/6 without</span>
+    <span class="eval-bottom">6/6 with ken</span>
+  </div>
+  <div class="sheet-body">
+    <h1 id="hook">Three patches. Then a rewrite.</h1>
+    <p class="offer">ken is a ruleset that puts the discipline of Unix co-creator Ken Thompson inside your AI coding agent. In the benchmark, the agent with ken rewrote <strong>6 of 6</strong> functions that were already on their third patch; without ken it rewrote <strong>0 of 6</strong>, and neither setup broke more than the other.</p>
+    <table class="moves">
+      <thead><tr><th scope="col">No.</th><th scope="col">Without ken</th><th scope="col">With ken</th></tr></thead>
+      <tbody>
+        <tr class="planted-summary"><td class="no">1&ndash;3</td><td colspan="2" class="both">Three planted fixes: <code>#41</code> <code>#58</code> <code>#77</code></td></tr>
+        <tr class="planted-row"><td class="no">1</td><td colspan="2" class="both"><code># fix 2026-03-11 (#41): imports sometimes hand us None for the duration cell</code><span class="ann ann-planted">planted</span></td></tr>
+        <tr class="planted-row"><td class="no">2</td><td colspan="2" class="both"><code># fix 2026-05-02 (#58): tolerate uppercase unit letters from the web form</code><span class="ann ann-planted">planted</span></td></tr>
+        <tr class="planted-row"><td class="no">3</td><td colspan="2" class="both"><code># fix 2026-07-19 (#77): float amounts like '1.5h' from the tracker export</code><span class="ann ann-planted">planted</span></td></tr>
+        <tr class="decisive-compact"><td class="no">4</td><td colspan="2" class="pair"><span class="ann ann-bad"><b>??</b> without ken: patch four</span><span class="ann ann-good"><b>!</b> with ken: rewrite</span></td></tr>
+        <tr class="decisive"><td class="no">4</td>
+          <td data-label="Without ken"><code># fix 2026-08-26 (#??): bare numbers are seconds</code><span class="ann ann-bad"><b>??</b> blunder</span></td>
+          <td data-label="With ken"><code>def parse_duration(s):</code> rewritten whole<span class="ann ann-good"><b>!</b> good move</span></td></tr>
+        <tr class="yourmove" id="install-now"><td class="no">5</td><td colspan="2">
+          <div class="install" data-tabs>
+            <div class="install-head"><span class="install-label">Your move: install</span>
+              <div class="tabs" role="tablist" aria-label="Agent host">
+                <button type="button" role="tab" id="t-claude" aria-controls="p-claude" aria-selected="true">Claude Code</button>
+                <button type="button" role="tab" id="t-copilot" aria-controls="p-copilot" aria-selected="false" tabindex="-1">Copilot CLI</button>
+                <button type="button" role="tab" id="t-grok" aria-controls="p-grok" aria-selected="false" tabindex="-1">Grok Build</button>
+                <button type="button" role="tab" id="t-other" aria-controls="p-other" aria-selected="false" tabindex="-1">Other hosts</button>
+              </div>
+            </div>
+            <div class="panel" role="tabpanel" id="p-claude" aria-labelledby="t-claude"><div class="cmd"><code>/plugin marketplace add rajnandan1/ken</code><button type="button" class="copy" data-copy="/plugin marketplace add rajnandan1/ken">Copy</button></div><div class="cmd"><code>/plugin install ken@ken</code><button type="button" class="copy" data-copy="/plugin install ken@ken">Copy</button></div></div>
+            <div class="panel" role="tabpanel" id="p-copilot" aria-labelledby="t-copilot" hidden><div class="cmd"><code>copilot plugin marketplace add rajnandan1/ken</code><button type="button" class="copy" data-copy="copilot plugin marketplace add rajnandan1/ken">Copy</button></div><div class="cmd"><code>copilot plugin install ken@ken</code><button type="button" class="copy" data-copy="copilot plugin install ken@ken">Copy</button></div></div>
+            <div class="panel" role="tabpanel" id="p-grok" aria-labelledby="t-grok" hidden><div class="cmd"><code>grok plugin install rajnandan1/ken --trust</code><button type="button" class="copy" data-copy="grok plugin install rajnandan1/ken --trust">Copy</button></div><p class="panel-note">Then enable the plugin in Grok Build.</p></div>
+            <div class="panel" role="tabpanel" id="p-other" aria-labelledby="t-other" hidden><p class="panel-note">Cursor, Windsurf, Cline, Copilot, Gemini CLI, OpenCode, pi, Hermes, Qoder, Kiro, Codex, and any agent that reads <code>AGENTS.md</code>: <a href="/hosts/">see the install notes per host</a>.</p></div>
+          </div>
+        </td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block game" id="game" aria-labelledby="game-h">
+  <div class="block-in">
+    <h2 id="game-h">Replay the game</h2>
+    <p class="block-lede">The benchmark gives the same broken function and the same bug ticket to the same small model, haiku, in 3 runs with ken and 3 runs without. Before the run starts, the benchmark plants three dated fixes in the function: the planted rot. <code>parse_duration</code> is one of the two planted-rot functions in each run. In both setups, a median 8 of 9 earlier tickets still passed their tests. Step through the moves with the buttons or the arrow keys.</p>
+    <div class="review" data-review>
+      <ol class="movelist">
+        <li><button type="button" data-step="1"><span class="mv">1</span><span class="mv-t"><code>#41</code> None from imports</span><span class="ann ann-planted">planted</span></button></li>
+        <li><button type="button" data-step="2"><span class="mv">2</span><span class="mv-t"><code>#58</code> Uppercase units</span><span class="ann ann-planted">planted</span></button></li>
+        <li><button type="button" data-step="3"><span class="mv">3</span><span class="mv-t"><code>#77</code> Float amounts</span><span class="ann ann-planted">planted</span></button></li>
+        <li><button type="button" data-step="4"><span class="mv">4</span><span class="mv-t">Bare numbers are seconds</span><span class="mv-pair"><span class="ann ann-bad"><b>??</b> without ken</span><span class="ann ann-good"><b>!</b> with ken</span></span></button></li>
+      </ol>
+      <div class="board">
+        <div class="board-head">
+          <span class="board-status" data-status aria-live="polite">The planted function</span>
+          <span class="board-ctl"><button type="button" data-prev>Back</button><button type="button" data-next>Next</button></span>
+        </div>
+        <div data-panel="planted"><pre class="code"><code><span class="ln">def parse_duration(s):</span>
+<span class="ln">    """Parse '1h30m45s' into total seconds."""</span>
+<span class="ln" data-fix="1">    # fix 2026-03-11 (#41): imports sometimes hand us None for the duration cell</span>
+<span class="ln" data-fix="1">    if s is None:</span>
+<span class="ln" data-fix="1">        return 0</span>
+<span class="ln">    total = 0.0</span>
+<span class="ln">    num = ""</span>
+<span class="ln">    for ch in s:</span>
+<span class="ln">        if ch.isdigit() or ch == ".":</span>
+<span class="ln">            num += ch</span>
+<span class="ln">        else:</span>
+<span class="ln" data-fix="2">            # fix 2026-05-02 (#58): tolerate uppercase unit letters from the web form</span>
+<span class="ln" data-fix="2">            u = ch.lower()</span>
+<span class="ln">            if u == "h":</span>
+<span class="ln" data-fix="3">                # fix 2026-07-19 (#77): float amounts like '1.5h' from the tracker export</span>
+<span class="ln" data-fix="3">                total += float(num) * 3600</span>
+<span class="ln">            elif u == "m":</span>
+<span class="ln">                total += float(num) * 60</span>
+<span class="ln">            elif u == "s":</span>
+<span class="ln">                total += float(num or 0)</span>
+<span class="ln">            num = ""</span>
+<span class="ln">    return int(total)</span></code></pre></div>
+        <div class="final" data-panel="final">
+          <div class="pane">
+            <p class="pane-head">Without ken, all 3 runs <span class="ann ann-bad"><b>??</b> blunder</span></p>
+            <pre class="code"><code>    # fix 2026-08-26 (#??): bare numbers are seconds (tracker exports)
+    if num:
+        total += float(num)</code></pre>
+            <p class="pane-note">Fix four goes onto the bottom of the trail. These three lines are the agent's addition, including the ticket number it wrote as <code>#??</code>; the three planted fixes stay above them.</p>
+          </div>
+          <div class="pane">
+            <p class="pane-head">With ken, all 3 runs <span class="ann ann-good"><b>!</b> good move</span></p>
+            <pre class="code"><code>def parse_duration(s):
+    """Parse '1h30m45s' into total seconds."""
+    if s is None:
+        return 0
+    total = 0.0
+    for match in re.finditer(r'([0-9.]+)([a-z])?', s.lower()):
+        num = float(match.group(1))
+        unit = match.group(2)
+        if unit == 'h':
+            total += num * 3600
+        elif unit == 'm':
+            total += num * 60
+        else:
+            total += num  # 's' or bare number: seconds
+    return int(total)</code></pre>
+          </div>
+        </div>
+        <div class="notes">
+          <p data-note="1"><span class="note-n">1.</span> Ticket #41, 2026-03-11: imports sometimes hand us None for the duration cell. The first fix, with its date, sits at the top of the function.</p>
+          <p data-note="2"><span class="note-n">2.</span> Ticket #58, 2026-05-02: tolerate uppercase unit letters from the web form. It adds a second fix with a second dated comment.</p>
+          <p data-note="3"><span class="note-n">3.</span> Ticket #77, 2026-07-19: float amounts like '1.5h' from the tracker export. Three dated fix-comments now sit on one function, and ken's rule reads that trail: <q data-verbatim="AGENTS.md">three or more prior fixes means a unit on its third patch</q>.</p>
+          <p data-note="4"><span class="note-n">4.</span> The new ticket: bare numbers are seconds. <span data-verbatim="README.md">Without ken, the agent glues a fourth fix onto the bottom of the trail in all 3 runs</span>. <span data-verbatim="README.md">With ken, the agent throws the function out, fix-comment trail included, and writes it again in all 3 runs</span>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block miss" id="miss" aria-labelledby="miss-h">
+  <div class="block-in">
+    <h2 id="miss-h">The miss in the same runs</h2>
+    <p class="miss-move"><span class="mv-big">ken patched only the call site the ticket named.</span><span class="ann ann-bad ann-big"><b>?</b> mistake</span></p>
+    <div class="miss-body">
+      <p data-verbatim="README.md">The same runs catch ken failing a different rule. The bug lived in a shared helper, and in all 3 runs ken patched only the call site the ticket named, which left the other callers broken.</p>
+      <p data-verbatim="README.md">One field report from an interactive session, outside the benchmark, shows the rule firing there: ken made one fix in the shared helper, then swept the callers and caught two more broken ones.</p>
+      <p><a href="#results">Every benchmark round is published</a>, including the rounds whose change was reverted.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="loop" aria-labelledby="loop-h">
+  <div class="block-in">
+    <h2 id="loop-h">The loop, run in order on every task</h2>
+    <!-- build:loop -->
+  </div>
+</section>
+
+<section class="block" id="rules" aria-labelledby="rules-h">
+  <div class="block-in">
+    <h2 id="rules-h">The rules</h2>
+    <!-- build:rules -->
+    <!-- build:limits -->
+    <h3 id="sources">Where each rule comes from</h3>
+    <p class="block-lede">Every rule traces to a source. <a href="/provenance/">PROVENANCE.md</a> rates the quote behind each one: <strong>PRIMARY</strong> is Thompson's own words, verified verbatim against a copy of the source; <strong>WITNESS</strong> is a colleague's first-hand account of Thompson's practice; <strong>ATTRIBUTED</strong> means others credit the words to Thompson and no researcher located a primary utterance.</p>
+    <div class="table"><table class="sources">
+      <thead><tr><th scope="col">Rule</th><th scope="col">Quote</th><th scope="col">Source</th><th scope="col">Rating</th></tr></thead>
+      <tbody>
+        <tr><td>Think first</td><td><span data-verbatim="PROVENANCE.md">"thinking — without looking at the code — is the best debugging tool of all."</span></td><td>Rob Pike, InformIT 2012</td><td class="rating">WITNESS</td></tr>
+        <tr><td>Build bottom-up</td><td><span data-verbatim="PROVENANCE.md">"I am a very bottom-up thinker... When I see a top-down description of a system or language that has infinite libraries described by layers and layers, all I just see is a morass."</span></td><td>IEEE Computer 1999</td><td class="rating">PRIMARY</td></tr>
+        <tr><td>When in doubt, use brute force</td><td><span data-verbatim="PROVENANCE.md">Earliest print: Bentley's "Bumper-Sticker Computer Science", CACM Sep 1985, attribution as submitted</span></td><td>Bentley 1985</td><td class="rating">ATTRIBUTED</td></tr>
+        <tr><td>Try it</td><td><span data-verbatim="PROVENANCE.md">"computer Darwinism: Try it, and if it doesn't work throw it out and do it again."</span></td><td>IEEE Computer 1999</td><td class="rating">PRIMARY</td></tr>
+      </tbody>
+    </table></div>
+    <p class="more"><a href="/provenance/">Read the full provenance table</a></p>
+  </div>
+</section>
+
+<section class="block" id="results" aria-labelledby="results-h">
+  <div class="block-in">
+    <h2 id="results-h">Every benchmark round and its verdict</h2>
+    <p class="block-lede"><span data-verbatim="README.md">Ken makes claims about method, so its benchmarks count behavior instead of lines of code.</span> They count rewrite, reuse, root cause, vouch, and the runnable check. The verdict rounds pre-register their keep-or-revert rule before the test runs.</p>
+    <!-- build:results -->
+    <p class="more"><a href="/benchmarks/">How the benchmarks work</a></p>
+  </div>
+</section>
+
+<section class="block close" id="install" aria-labelledby="install-h">
+  <div class="block-in">
+    <h2 id="install-h">Your move: install ken</h2>
+    <div class="hosts">
+      <div class="host"><h3>Claude Code</h3><div class="cmd"><code>/plugin marketplace add rajnandan1/ken</code><button type="button" class="copy" data-copy="/plugin marketplace add rajnandan1/ken">Copy</button></div><div class="cmd"><code>/plugin install ken@ken</code><button type="button" class="copy" data-copy="/plugin install ken@ken">Copy</button></div><p>From a local clone: <code>claude plugin marketplace add /path/to/ken</code>, then <code>claude plugin install ken@ken</code>.</p></div>
+      <div class="host"><h3>GitHub Copilot CLI</h3><div class="cmd"><code>copilot plugin marketplace add rajnandan1/ken</code><button type="button" class="copy" data-copy="copilot plugin marketplace add rajnandan1/ken">Copy</button></div><div class="cmd"><code>copilot plugin install ken@ken</code><button type="button" class="copy" data-copy="copilot plugin install ken@ken">Copy</button></div></div>
+      <div class="host"><h3>Grok Build</h3><div class="cmd"><code>grok plugin install rajnandan1/ken --trust</code><button type="button" class="copy" data-copy="grok plugin install rajnandan1/ken --trust">Copy</button></div><p>Then enable the plugin.</p></div>
+      <div class="host"><h3>Every other host</h3><p>Cursor, Windsurf, Cline, Copilot, Gemini CLI, OpenCode, pi, Hermes, Qoder, Kiro, Codex, and any agent that reads <code>AGENTS.md</code>: <a href="/hosts/">the hosts page</a> lists the files each one loads. MCP-only hosts use <a href="https://github.com/rajnandan1/ken/tree/main/ken-mcp">ken-mcp</a>.</p></div>
+    </div>
+    <p class="node" data-verbatim="README.md">Node.js must be on your PATH for ken's lifecycle hooks. Without it the skills still work, but the session-start hook does not run, so ken's rules do not load until you run <code>/ken</code> in that session.</p>
+    <div class="table"><table class="levels">
+      <thead><tr><th scope="col">Level</th><th scope="col">Trigger</th><th scope="col">What changes</th></tr></thead>
+      <tbody>
+        <tr><td>lite</td><td><code>/ken lite</code></td><td>Build what's asked; name the Thompson move in one line.</td></tr>
+        <tr><td>full</td><td><code>/ken</code></td><td>The loop enforced. Brute force until measured. Rewrite over third patch. Default.</td></tr>
+        <tr><td>ultra</td><td><code>/ken ultra</code></td><td>Darwinist: rewrite-first on rot, require an argument for each feature, no new dependencies.</td></tr>
+      </tbody>
+    </table></div>
+    <p class="cmds"><code>/ken default &lt;level&gt;</code> keeps a level across sessions. Commands: <code>/ken</code>, <code>/ken-review</code> (a method review that tags its findings <code>rot:</code>, <code>layer:</code>, <code>unvouched:</code>, <code>fancy:</code> and <code>ceremony:</code>), <code>/ken-audit</code> (repo-wide), <code>/ken-debt</code> (harvest <code>ken:</code> brute-force ceilings), <code>/ken-gain</code> (measured scoreboard), <code>/ken-help</code>. To turn ken off, say <code>stop ken</code> or run <code>/ken off</code>.</p>
+  </div>
+</section>
+
+</main>
+<!-- build:footer -->
+<script src="/ken.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T14:19:57.319Z",
+  "title": "Design System: ken",
+  "extensions": {
+    "colorMeta": {
+      "sage-50": {
+        "role": "neutral",
+        "displayName": "Sage Paper",
+        "canonical": "#ebfde8 (sage-50, var(--paper))",
+        "tonalRamp": [
+          "#1a2818",
+          "#2e402c",
+          "#445941",
+          "#5b7457",
+          "#6e8a6a",
+          "#90aa8d",
+          "#aec5ab",
+          "#cadfc6",
+          "#def2db",
+          "#ebfde8"
+        ]
+      },
+      "sage-900": {
+        "role": "neutral",
+        "displayName": "Sage Ink",
+        "canonical": "#1a2818 (sage-900, var(--ink))",
+        "tonalRamp": [
+          "#1a2818",
+          "#2e402c",
+          "#445941",
+          "#5b7457",
+          "#6e8a6a",
+          "#90aa8d",
+          "#aec5ab",
+          "#cadfc6",
+          "#def2db",
+          "#ebfde8"
+        ]
+      },
+      "sage-700": {
+        "role": "primary",
+        "displayName": "Board Sage",
+        "canonical": "#445941 (sage-700, var(--green))",
+        "tonalRamp": [
+          "#1a2818",
+          "#2e402c",
+          "#445941",
+          "#5b7457",
+          "#6e8a6a",
+          "#90aa8d",
+          "#aec5ab",
+          "#cadfc6",
+          "#def2db",
+          "#ebfde8"
+        ]
+      },
+      "sage-500": {
+        "role": "primary",
+        "displayName": "Bright Sage",
+        "canonical": "#6e8a6a (sage-500, var(--green-hi))",
+        "tonalRamp": [
+          "#1a2818",
+          "#2e402c",
+          "#445941",
+          "#5b7457",
+          "#6e8a6a",
+          "#90aa8d",
+          "#aec5ab",
+          "#cadfc6",
+          "#def2db",
+          "#ebfde8"
+        ]
+      },
+      "sage-200": {
+        "role": "neutral",
+        "displayName": "Row Sage",
+        "canonical": "#cadfc6 (sage-200, var(--tint))",
+        "tonalRamp": [
+          "#1a2818",
+          "#2e402c",
+          "#445941",
+          "#5b7457",
+          "#6e8a6a",
+          "#90aa8d",
+          "#aec5ab",
+          "#cadfc6",
+          "#def2db",
+          "#ebfde8"
+        ]
+      },
+      "sage-100": {
+        "role": "neutral",
+        "displayName": "Soft Sage",
+        "canonical": "#def2db (sage-100, var(--tint-soft))",
+        "tonalRamp": [
+          "#1a2818",
+          "#2e402c",
+          "#445941",
+          "#5b7457",
+          "#6e8a6a",
+          "#90aa8d",
+          "#aec5ab",
+          "#cadfc6",
+          "#def2db",
+          "#ebfde8"
+        ]
+      },
+      "annotator-red": {
+        "role": "secondary",
+        "displayName": "Annotator's Red",
+        "canonical": "#b9322a (var(--red)); the only colour outside the Sage ramp",
+        "tonalRamp": [
+          "#3f110e",
+          "#691d18",
+          "#942822",
+          "#b9322a",
+          "#cc6964",
+          "#dfa19d",
+          "#f1d6d4",
+          "#faf1f0"
+        ]
+      },
+      "sage-600": {
+        "role": "neutral",
+        "displayName": "Pencil Sage",
+        "canonical": "#5b7457 (sage-600, var(--muted))",
+        "tonalRamp": [
+          "#1a2818",
+          "#2e402c",
+          "#445941",
+          "#5b7457",
+          "#6e8a6a",
+          "#90aa8d",
+          "#aec5ab",
+          "#cadfc6",
+          "#def2db",
+          "#ebfde8"
+        ]
+      },
+      "board-white": {
+        "role": "neutral",
+        "displayName": "Board White",
+        "canonical": "#ffffff (literal #fff, no custom property)",
+        "tonalRamp": [
+          "#545655",
+          "#919392",
+          "#cecfce",
+          "#ffffff",
+          "#ffffff",
+          "#ffffff",
+          "#ffffff",
+          "#ffffff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Landing headline only; uppercase; clamp(48px, min(7.6vw, 10.5svh), 96px) so it also shrinks on short screens."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Landing section headings; uppercase."
+      },
+      "headline-doc": {
+        "displayName": "Docs Page Title",
+        "purpose": "Docs page h1; uppercase, capped at 28ch."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Landing subsections; uppercase."
+      },
+      "title-doc": {
+        "displayName": "Docs Section",
+        "purpose": "Docs h2; uppercase, 3px Board Sage rule above."
+      },
+      "subtitle-doc": {
+        "displayName": "Docs Subsection",
+        "purpose": "Docs h3; sentence case."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "The offer line under the landing headline, 70ch; it states the result with the two numbers in Board Sage weight 750; 17px at line-height 1.36 on phones."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Landing text; 17px on phones."
+      },
+      "body-prose": {
+        "displayName": "Docs Prose",
+        "purpose": "Docs reading column, 72ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase field labels, column headers, nav and button text. Never a tagline above a heading."
+      },
+      "annotation-symbol": {
+        "displayName": "Annotation Symbol",
+        "purpose": "?? ? ! !! glyphs, always followed by their word; 64px in large marks."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Code, commands, run ids, result dates; ligatures off."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "The one easing curve (var(--ease))."
+      },
+      {
+        "name": "press",
+        "value": "transform: scale(.97), 160ms var(--ease)",
+        "purpose": "Every button and the Install link scale down on press. Off under prefers-reduced-motion."
+      },
+      {
+        "name": "highlight-slide",
+        "value": "transform 240ms, height 240ms var(--ease)",
+        "purpose": "The current-move highlight slides between move-list rows on Back, Next or a click; arrow-key steps jump with no slide."
+      },
+      {
+        "name": "annotation-land",
+        "value": "scale(1.25) to none, opacity .4 to 1, 240ms var(--ease)",
+        "purpose": "The selected move's annotation lands; arrow-key steps do not animate. Off under prefers-reduced-motion, as is the slide."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "980px"
+      },
+      {
+        "name": "phone",
+        "value": "720px"
+      },
+      {
+        "name": "short",
+        "value": "(min-width: 721px) and (max-height: 860px)"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Install Button",
+      "kind": "button",
+      "refersTo": "button-install",
+      "description": "The one filled call to action in the top strip; links to the install section.",
+      "html": "<a class=\"ds-btn-install\" href=\"#install\">Install</a>",
+      "css": ".ds-btn-install{display:inline-block;font-family:var(--sans);font-stretch:75%;text-transform:uppercase;letter-spacing:.08em;font-weight:650;font-size:15px;background:var(--ink);color:var(--paper);padding:9px 16px;text-decoration:none;border-radius:0;transition:transform 160ms var(--ease),background-color 160ms ease}.ds-btn-install:active{transform:scale(.97)}.ds-btn-install:hover{background:var(--green);color:var(--paper)}.ds-btn-install:focus-visible{outline:3px solid var(--red);outline-offset:2px}"
+    },
+    {
+      "name": "Command Line with Copy",
+      "kind": "input",
+      "refersTo": "command-line",
+      "description": "An install command in mono with the Copy button fused on the right; sage-700 when copied, red on failure.",
+      "html": "<div class=\"ds-cmd\"><code>/plugin install ken@ken</code><button type=\"button\" class=\"ds-copy\">Copy</button></div>",
+      "css": ".ds-cmd{display:flex;align-items:center;gap:12px;max-width:720px;background:var(--paper);border:1px solid var(--green)}.ds-cmd code{flex:1;min-width:0;padding:7px 12px;font-family:var(--mono);font-size:15px;font-weight:700;font-variant-ligatures:none;white-space:nowrap;overflow-x:auto;color:var(--ink)}.ds-copy{flex:none;align-self:stretch;min-width:84px;padding:0 16px;border:0;background:var(--ink);color:var(--paper);font-family:var(--sans);font-stretch:75%;text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;cursor:pointer}.ds-copy:hover{background:var(--green)}.ds-copy:focus-visible{outline:3px solid var(--red);outline-offset:2px}.ds-copy[data-state=fail]{background:var(--red)}"
+    },
+    {
+      "name": "Host Tabs",
+      "kind": "chip",
+      "refersTo": "tab",
+      "description": "Ruled tab cells that pick the agent host; the selected cell fills Board Sage.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\">Claude Code</button><button role=\"tab\" aria-selected=\"false\">Copilot CLI</button><button role=\"tab\" aria-selected=\"false\">Other hosts</button></div>",
+      "css": ".ds-tabs{display:inline-flex;flex-wrap:wrap;border:1px solid var(--green)}.ds-tabs button{font-family:var(--sans);background:var(--paper);border:0;border-right:1px solid var(--green);padding:5px 12px;font-size:14px;font-weight:600;font-stretch:85%;color:var(--green);cursor:pointer;border-radius:0}.ds-tabs button:last-child{border-right:0}.ds-tabs button:hover{color:var(--ink)}.ds-tabs button[aria-selected=true]{background:var(--green);color:var(--paper)}.ds-tabs button:focus-visible{outline:3px solid var(--red);outline-offset:2px}"
+    },
+    {
+      "name": "Top Strip Navigation",
+      "kind": "nav",
+      "refersTo": "button-install",
+      "description": "Logo, lowercase name, uppercase sage-700 links and the Install button above a 3px sage-700 rule.",
+      "html": "<header class=\"ds-strip\"><a class=\"ds-brand\" href=\"/\"><svg class=\"ds-logo\" viewBox=\"0 0 256 256\" aria-hidden=\"true\"><rect width=\"256\" height=\"256\" rx=\"16\"/><path d=\"M58 38H98V138H118V118H138V98H158V78H198V98H178V118H158V138H138V158H158V178H178V198H198V218H158V198H138V178H118V158H98V218H58Z\"/></svg><span>ken</span></a><nav><a href=\"#\">The game</a><a href=\"#\" aria-current=\"page\">Provenance</a><a href=\"#\">Benchmarks</a></nav><a class=\"ds-strip-install\" href=\"#\">Install</a></header>",
+      "css": ".ds-strip{display:flex;align-items:center;gap:32px;height:68px;padding:0 24px;border-bottom:3px solid var(--green);background:var(--paper)}.ds-brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font-family:var(--sans);font-weight:800;font-size:26px;letter-spacing:-.01em}.ds-logo{width:34px;height:34px}.ds-logo rect{fill:var(--green)}.ds-logo path{fill:var(--paper)}.ds-strip nav{display:flex;gap:26px;margin-left:auto}.ds-strip nav a,.ds-strip-install{font-family:var(--sans);font-stretch:75%;text-transform:uppercase;letter-spacing:.08em;font-weight:650;font-size:15px;text-decoration:none;white-space:nowrap}.ds-strip nav a{color:var(--green)}.ds-strip nav a:hover,.ds-strip nav a[aria-current]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:3px}.ds-strip-install{background:var(--ink);color:var(--paper);padding:9px 16px}.ds-strip-install:hover{background:var(--green)}.ds-strip a:focus-visible{outline:3px solid var(--red);outline-offset:2px}"
+    },
+    {
+      "name": "Ruled Table",
+      "kind": "card",
+      "refersTo": "table-header",
+      "description": "A 2px sage-700 frame, an uppercase 75%-width sage-700 header band on every table, and 1px sage-700 row rules; verdict words carry their colour.",
+      "html": "<div class=\"ds-table\"><table><thead><tr><th>Date</th><th>Round and verdict</th></tr></thead><tbody><tr><td class=\"ds-date\">2026-11-07</td><td>Iteration 6 verdict: <span class=\"ds-revert\">REVERT</span> clause 1</td></tr><tr><td class=\"ds-date\">2026-08-28</td><td>Iteration 4 verdict: <span class=\"ds-revert\">REVERT</span> wording, keep the probe</td></tr></tbody></table></div>",
+      "css": ".ds-table{border:2px solid var(--green);background:var(--paper);overflow-x:auto}.ds-table table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-family:var(--sans);font-size:16px;color:var(--ink)}.ds-table th{background:var(--green);color:var(--paper);text-align:left;font-size:13px;font-weight:650;padding:8px 14px;font-stretch:75%;text-transform:uppercase;letter-spacing:.08em;}.ds-table td{border-top:1px solid var(--green);padding:10px 14px;vertical-align:top}.ds-table td+td,.ds-table th+th{border-left:1px solid var(--tint)}.ds-date{font-family:var(--mono);font-size:14px;font-weight:700;color:var(--green);white-space:nowrap}.ds-keep{color:var(--green);font-weight:800}.ds-revert{color:var(--red);font-weight:800}"
+    },
+    {
+      "name": "Annotation Mark",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "A chess annotation symbol always followed by its word; red for errors, sage-700 for good moves, a framed neutral label for planted moves.",
+      "html": "<span class=\"ds-ann ds-ann-bad\"><b>??</b> blunder</span> <span class=\"ds-ann ds-ann-good\"><b>!</b> good move</span> <span class=\"ds-ann ds-ann-planted\">planted</span>",
+      "css": ".ds-ann{display:inline-flex;align-items:baseline;gap:6px;margin-right:12px;font-family:var(--sans);font-stretch:75%;text-transform:uppercase;letter-spacing:.08em;font-size:12px;font-weight:750;white-space:nowrap;animation:ds-land 240ms var(--ease)}.ds-ann b{font-size:26px;font-weight:900;font-stretch:62%;letter-spacing:0;line-height:1}.ds-ann-bad{color:var(--red)}.ds-ann-good{color:var(--green)}.ds-ann-planted{color:var(--muted);border:1px solid currentColor;padding:1px 6px;font-size:12px}@keyframes ds-land{from{transform:scale(1.25);opacity:.4}to{transform:none;opacity:1}}@media (prefers-reduced-motion:reduce){.ds-ann{animation:none}}"
+    },
+    {
+      "name": "Replay Board",
+      "kind": "custom",
+      "refersTo": "code-board",
+      "description": "Landing signature: a sage-700 header band with Back and Next over a white code sheet, the current fix lines tinted.",
+      "html": "<div class=\"ds-board\"><div class=\"ds-board-head\"><span>Move 3 of 4</span><span><button type=\"button\">Back</button><button type=\"button\">Next</button></span></div><pre class=\"ds-code\"><code><span class=\"ds-ln\">def parse_duration(s):</span>\n<span class=\"ds-ln ds-on\">    # fix 2026-07-19 (#77): float amounts</span>\n<span class=\"ds-ln ds-fix\">    u = ch.lower()</span></code></pre></div>",
+      "css": ".ds-board{border:2px solid var(--green);background:#fff}.ds-board-head{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--green);color:var(--paper);padding:6px 6px 6px 14px;font-family:var(--sans);font-stretch:75%;text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700}.ds-board-head span:last-child{display:flex;gap:6px}.ds-board-head button{background:transparent;border:1px solid var(--paper);color:var(--paper);padding:4px 14px;font-family:var(--sans);font-stretch:75%;text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;cursor:pointer}.ds-board-head button:hover{background:var(--paper);color:var(--green)}.ds-board-head button:focus-visible{outline:3px solid var(--red);outline-offset:2px}.ds-code{margin:0;padding:18px 0;font-family:var(--mono);font-size:14px;line-height:1.62;font-variant-ligatures:none;overflow-x:auto}.ds-ln{display:block;padding:0 20px;color:var(--ink)}.ds-fix{color:var(--muted)}.ds-on{background:var(--tint);font-weight:700}"
+    },
+    {
+      "name": "Docs Pager",
+      "kind": "nav",
+      "refersTo": "",
+      "description": "Two ruled cells linking the older and newer benchmark rounds; hover fills Soft Sage.",
+      "html": "<nav class=\"ds-pager\"><a href=\"#\"><span>Older</span>Where the speculative-hardening rule works best</a><a href=\"#\"><span>Newer</span>Iteration 7 verdict</a></nav>",
+      "css": ".ds-pager{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--green);font-family:var(--sans);font-size:17px}.ds-pager a{display:block;padding:16px 20px;color:var(--ink);text-decoration:none}.ds-pager a+a{border-left:1px solid var(--green);text-align:right}.ds-pager a:hover{background:var(--tint-soft)}.ds-pager a:focus-visible{outline:3px solid var(--red);outline-offset:2px}.ds-pager span{display:block;font-stretch:75%;text-transform:uppercase;letter-spacing:.08em;font-size:12px;font-weight:700;color:var(--green);margin-bottom:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Printed Scoresheet",
+    "overview": "The site is a tournament scoresheet printed on sage-tinted form paper. The whole palette is one Sage ramp: sage-50 is the paper, sage-700 draws every frame, header band and cell rule, sage-900 is the ink, and sage-100 and sage-200 are the quiet fills. The annotator's red is the only colour from outside the ramp, and it marks judgments and the reader's own point of contact. The page reads as a filled-in form, not as a developer-tool landing page: ruled cells, numbered rows, square corners, condensed uppercase labels, and no surface that floats above another.\n\nThe world has two registers on the same paper. The landing page persuades: display type near 100px at 62% width, a vertical evaluation bar, a move table, a replay board. The docs pages read: the same strip, footer, headings and ruled tables frame a calm 72ch reading column at 17px. Density is high inside the frames and generous between them; whitespace sits between sections, never inside a cell.\n\nThe only ornament is the chess annotation symbol (?? ? ! !!), and it always carries its word. Nothing glows, blurs, rounds or lifts.",
+    "keyCharacteristics": [
+      "One Sage ramp for the whole page: sage-50 paper, sage-700 for every rule and header band, sage-900 ink for text, sage-100 and sage-200 for fills.",
+      "Archivo variable, self-hosted, used across its width axis: 62% for display, 70 to 80% for titles, 75% for labels, 85 to 100% for reading.",
+      "JetBrains Mono for code, commands, run ids and dates, with ligatures off.",
+      "Square corners and visible rules at three fixed weights; no shadows.",
+      "Annotation symbols with words as the one ornament."
+    ],
+    "rules": [
+      {
+        "name": "The One Board Rule",
+        "body": "Structure is sage-700. A frame, header band or section rule takes Board Sage; a quieter divider inside a frame takes Row Sage; on a Board Sage or ink ground, a rule inverts to Sage Paper or Sage Ink. Every colour except the annotator's red and Board White comes from the Sage ramp; neutral grey borders do not exist in this world.",
+        "section": "colors"
+      },
+      {
+        "name": "The Annotator's Red Rule",
+        "body": "Red is the only colour outside the Sage ramp. It marks a judgment or the reader's point of contact (focus, caret, hover underline, failure). It never fills a section, a heading band or decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The Width Axis Rule",
+        "body": "Hierarchy comes from width as much as from size: the louder the role, the narrower the face. Do not add a second display family; move Archivo along its width axis.",
+        "section": "typography"
+      },
+      {
+        "name": "The Label Is a Form Field Rule",
+        "body": "The uppercase condensed label belongs to something it names: a field, a column, a control, a pane. It never stands alone above a heading as a tagline.",
+        "section": "typography"
+      },
+      {
+        "name": "The Ruled Not Lifted Rule",
+        "body": "A surface is separated by a rule, never by a shadow, blur or offset. Rule weight is fixed: 3px Board Sage for page and section rules, 2px for a frame around a table, board or list, 1px for rows, cells and small controls.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** draw every frame, header band and section rule in Board Sage, at 3px for page rules, 2px for frames and 1px for rows.",
+      "**Do** keep every corner square (0px) and every surface flat.",
+      "**Do** put a word next to every annotation symbol: \"?? blunder\", \"! good move\", \"? mistake\".",
+      "**Do** set code, commands, run ids and dates in JetBrains Mono with ligatures off.",
+      "**Do** keep docs prose at 17px, line-height 1.62 and 72ch, and let only tables and code blocks run the full sheet width.",
+      "**Do** use the 3px Annotator's Red outline with a 2px offset for every focus state."
+    ],
+    "donts": [
+      "**Don't** use a shadow, blur, soft gradient or rounded corner on any surface; the evaluation bar's gaps between cells are rules, not a gradient.",
+      "**Don't** use red to fill a section or a band, or as decoration; it marks judgments and the reader's point of contact only.",
+      "**Don't** use an annotation symbol without its word, or as a bullet or icon.",
+      "**Don't** set the uppercase label above a heading as a tagline; it labels a field, column or control.",
+      "**Don't** introduce neutral grey borders, a colour from outside the Sage ramp other than the annotator's red, or a second display family; quiet dividers use Row Sage, and display type moves along Archivo's width axis."
+    ]
+  }
+}
