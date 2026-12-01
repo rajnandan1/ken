@@ -5,6 +5,7 @@ const path = require('path');
 
 const root = path.join(__dirname, '..');
 const REPO = 'https://github.com/rajnandan1/ken';
+const SITE = 'https://ken.rajnandan.com';
 const OUT = path.join(root, '_site');
 
 const read = rel => fs.readFileSync(path.join(root, rel), 'utf8').replace(/\r\n/g, '\n');
@@ -205,14 +206,22 @@ const FOOTER = '<footer class="foot"><div class="foot-in"><p class="foot-line">'
   '<p>ken’s plugin architecture and benchmark harness are derived from <a href="https://github.com/DietrichGebert/ponytail">ponytail</a> by Dietrich Gebert (MIT). MIT © Raj Nandan Sharma.</p>' +
   '<p><a href="' + REPO + '">Source on GitHub</a> <a href="' + REPO + '/issues">Issues</a> <a href="https://rajnandan.com/posts/introducing-ken/">The announcement post</a></p></div></footer>';
 
-function head(title, description) {
+function head(title, description, url) {
+  const share = url
+    ? '<link rel="canonical" href="' + SITE + url + '">\n<meta property="og:url" content="' + SITE + url + '">\n'
+    : '';
   return '<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>' + esc(title) + '</title>\n' +
-    '<meta name="description" content="' + esc(description) + '">\n<link rel="icon" href="/favicon.svg" type="image/svg+xml">\n' +
+    '<meta name="description" content="' + esc(description) + '">\n' + share +
+    '<meta property="og:type" content="website">\n<meta property="og:site_name" content="ken">\n' +
+    '<meta property="og:title" content="' + esc(title) + '">\n<meta property="og:description" content="' + esc(description) + '">\n' +
+    '<meta property="og:image" content="' + SITE + '/og.png">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n' +
+    '<meta name="twitter:card" content="summary_large_image">\n<meta name="theme-color" content="#445941">\n' +
+    '<link rel="icon" href="/favicon.svg" type="image/svg+xml">\n' +
     '<link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>\n<link rel="stylesheet" href="/style.css">';
 }
 
-function page({ title, description, body, current, after = '' }) {
-  return '<!doctype html>\n<html lang="en">\n<head>\n' + head(title + ' · ken', description) + '\n</head>\n<body class="doc">\n' + header(current) +
+function page({ title, description, body, current, url, after = '' }) {
+  return '<!doctype html>\n<html lang="en">\n<head>\n' + head(title + ' · ken', description, url) + '\n</head>\n<body class="doc">\n' + header(current) +
     '\n<main class="doc-main">\n<article class="prose">\n' + body + '\n</article>' + after + '</main>\n' + FOOTER + '\n</body>\n</html>\n';
 }
 
@@ -231,7 +240,7 @@ function docPage(src, url, current, after) {
   if (!h1) throw new Error(src + ': no "# " title');
   const first = body.match(/<p>([\s\S]*?)<\/p>/);
   const description = first ? text(first[1]).slice(0, 157) + (text(first[1]).length > 157 ? '...' : '') : text(h1[1]);
-  return { url, html: page({ title: text(h1[1]), description, body: verdicts(body), current, after }) };
+  return { url, html: page({ title: text(h1[1]), description, body: verdicts(body), current, url, after }) };
 }
 
 function landing() {

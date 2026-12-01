@@ -37,4 +37,8 @@ test('the build renders every page and fills every landing marker', () => {
   const index = fs.readFileSync(path.join(__dirname, '..', '_site', 'index.html'), 'utf8');
   assert.doesNotMatch(index, /<!-- build:/);
   assert.strictEqual((index.match(/<li><span><strong>/g) || []).length, 6);
+  const provenance = fs.readFileSync(path.join(__dirname, '..', '_site', 'provenance', 'index.html'), 'utf8');
+  assert.match(provenance, /<link rel="canonical" href="https:\/\/ken\.rajnandan\.com\/provenance\/">/);
+  for (const html of [index, provenance]) assert.match(html, /<meta property="og:image" content="https:\/\/ken\.rajnandan\.com\/og\.png">/);
+  assert.ok(fs.existsSync(path.join(__dirname, '..', '_site', 'og.png')));
 });
