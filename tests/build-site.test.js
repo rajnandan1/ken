@@ -26,6 +26,7 @@ test('unsupported Markdown fails loudly', () => {
   assert.throws(() => md('```mermaid\nflowchart LR\n```'), /mermaid/);
   assert.throws(() => md('[gone](no-such-file.md)'), /broken link/);
   assert.throws(() => md('| a | b |\n| --- | --- |\n| one |'), /cells/);
+  assert.throws(() => md('```python linenums\nx = 1\n```'), /unsupported block/);
 });
 
 test('the build renders every page and fills every landing marker', () => {

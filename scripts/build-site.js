@@ -173,6 +173,7 @@ function blocks(lines, link) {
       throw new Error('raw HTML is not supported: ' + line);
     } else {
       const para = [];
+      if (startsBlock(line)) throw new Error('unsupported block: ' + line);
       while (i < lines.length && lines[i].trim() && (!para.length || !interrupts(lines[i])) && (para.length || !startsBlock(lines[i]))) {
         if (/^\s*=+\s*$/.test(lines[i])) throw new Error('setext headings are not supported: ' + para.join(' '));
         para.push(lines[i++].trim());
