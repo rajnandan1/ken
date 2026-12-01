@@ -1,0 +1,27 @@
+{
+  "buildPath": "code",
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-01T13:48:27.244Z",
+        "reason": "agent judgment: the 4 hits are the ruled-table frames, the eval bar's textless cells, the replay pane header band and the loop's 72px number column; each cell or band carries its own 8-14px padding, and the finish reviewer kept these frames"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "_site/**"
+        ],
+        "createdAt": "2026-12-01T13:48:27.686Z",
+        "reason": "agent judgment: _site/ is gitignored build output of site/ and the docs template; every hit is the .table frame around data tables whose th and td carry 8-14px padding"
+      }
+    ]
+  }
+}

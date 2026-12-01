@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ken share card</title>
+<!-- Renders site/og.png: chrome --headless=new --hide-scrollbars --window-size=1200,630 --screenshot=site/og.png file://$PWD/scripts/og-card.html -->
+<style>
+@font-face{font-family:Archivo;font-weight:100 900;font-stretch:62% 125%;src:url(../site/fonts/archivo-latin.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:400 700;src:url(../site/fonts/jetbrains-mono-latin.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0}
+html,body{width:1200px;height:630px;overflow:hidden}
+body{background:#ebfde8;color:#1a2818;font-family:Archivo,sans-serif;display:grid;grid-template-columns:56px 1fr;gap:40px;padding:48px 64px 48px 56px}
+.bar{display:flex;flex-direction:column;gap:3px;background:#445941;border:2px solid #1a2818}
+.bar i{flex:1;background:#1a2818}
+.top{display:flex;align-items:center;gap:16px;font-weight:800;font-size:34px}
+.top svg{width:44px;height:44px}
+.top span{margin-left:auto;font-family:"JetBrains Mono",monospace;font-size:20px;font-weight:700;color:#445941}
+h1{font-size:118px;line-height:.9;font-weight:850;font-stretch:62%;text-transform:uppercase;margin:40px 0 28px}
+.row{display:grid;grid-template-columns:1fr 1fr;border:2px solid #445941}
+.row div{padding:16px 20px;font-size:26px;font-stretch:85%;font-weight:600}
+.row div+div{border-left:1px solid #445941}
+.row b{font-size:44px;font-weight:900;font-stretch:62%;margin-right:10px;vertical-align:-4px}
+.bad b{color:#b9322a}.good b{color:#445941}
+.row small{display:block;font-size:15px;font-weight:750;font-stretch:75%;letter-spacing:.08em;text-transform:uppercase;color:#445941;margin-bottom:4px}
+</style>
+</head>
+<body>
+<div class="bar"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div>
+  <div class="top"><svg viewBox="0 0 256 256"><rect width="256" height="256" rx="16" fill="#445941"/><path fill="#ebfde8" d="M58 38H98V138H118V118H138V98H158V78H198V98H178V118H158V138H138V158H158V178H178V198H198V218H158V198H138V178H118V158H98V218H58Z"/></svg>ken<span>ken.rajnandan.com</span></div>
+  <h1>Three patches.<br>Then a rewrite.</h1>
+  <div class="row">
+    <div class="bad"><small>Without ken</small><b>??</b>0 of 6 rewritten</div>
+    <div class="good"><small>With ken</small><b>!</b>6 of 6 rewritten</div>
+  </div>
+</div>
+</body>
+</html>
