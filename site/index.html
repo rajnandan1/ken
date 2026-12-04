@@ -50,15 +50,17 @@
             <div class="install-head"><span class="install-label">Your move: install</span>
               <div class="tabs" role="tablist" aria-label="Agent host">
                 <button type="button" role="tab" id="t-claude" aria-controls="p-claude" aria-selected="true">Claude Code</button>
+                <button type="button" role="tab" id="t-codex" aria-controls="p-codex" aria-selected="false" tabindex="-1">Codex</button>
                 <button type="button" role="tab" id="t-copilot" aria-controls="p-copilot" aria-selected="false" tabindex="-1">Copilot CLI</button>
                 <button type="button" role="tab" id="t-grok" aria-controls="p-grok" aria-selected="false" tabindex="-1">Grok Build</button>
                 <button type="button" role="tab" id="t-other" aria-controls="p-other" aria-selected="false" tabindex="-1">Other hosts</button>
               </div>
             </div>
             <div class="panel" role="tabpanel" id="p-claude" aria-labelledby="t-claude"><div class="cmd"><code>/plugin marketplace add rajnandan1/ken</code><button type="button" class="copy" data-copy="/plugin marketplace add rajnandan1/ken">Copy</button></div><div class="cmd"><code>/plugin install ken@ken</code><button type="button" class="copy" data-copy="/plugin install ken@ken">Copy</button></div></div>
+            <div class="panel" role="tabpanel" id="p-codex" aria-labelledby="t-codex" hidden><div class="cmd"><code>codex plugin marketplace add rajnandan1/ken</code><button type="button" class="copy" data-copy="codex plugin marketplace add rajnandan1/ken">Copy</button></div><div class="cmd"><code>codex plugin add ken@ken</code><button type="button" class="copy" data-copy="codex plugin add ken@ken">Copy</button></div></div>
             <div class="panel" role="tabpanel" id="p-copilot" aria-labelledby="t-copilot" hidden><div class="cmd"><code>copilot plugin marketplace add rajnandan1/ken</code><button type="button" class="copy" data-copy="copilot plugin marketplace add rajnandan1/ken">Copy</button></div><div class="cmd"><code>copilot plugin install ken@ken</code><button type="button" class="copy" data-copy="copilot plugin install ken@ken">Copy</button></div></div>
             <div class="panel" role="tabpanel" id="p-grok" aria-labelledby="t-grok" hidden><div class="cmd"><code>grok plugin install rajnandan1/ken --trust</code><button type="button" class="copy" data-copy="grok plugin install rajnandan1/ken --trust">Copy</button></div><p class="panel-note">Then enable the plugin in Grok Build.</p></div>
-            <div class="panel" role="tabpanel" id="p-other" aria-labelledby="t-other" hidden><p class="panel-note">Cursor, Windsurf, Cline, Copilot, Gemini CLI, OpenCode, pi, Hermes, Qoder, Kiro, Codex, and any agent that reads <code>AGENTS.md</code>: <a href="/hosts/">see the install notes per host</a>.</p></div>
+            <div class="panel" role="tabpanel" id="p-other" aria-labelledby="t-other" hidden><p class="panel-note">Cursor, Windsurf, Cline, Copilot, Gemini CLI, OpenCode, pi, Hermes, Qoder, Kiro, and any agent that reads <code>AGENTS.md</code>: <a href="/hosts/">see the install notes per host</a>.</p></div>
           </div>
         </td></tr>
       </tbody>
@@ -195,9 +197,10 @@
     <h2 id="install-h">Your move: install ken</h2>
     <div class="hosts">
       <div class="host"><h3>Claude Code</h3><div class="cmd"><code>/plugin marketplace add rajnandan1/ken</code><button type="button" class="copy" data-copy="/plugin marketplace add rajnandan1/ken">Copy</button></div><div class="cmd"><code>/plugin install ken@ken</code><button type="button" class="copy" data-copy="/plugin install ken@ken">Copy</button></div><p>From a local clone: <code>claude plugin marketplace add /path/to/ken</code>, then <code>claude plugin install ken@ken</code>.</p></div>
+      <div class="host"><h3>Codex</h3><div class="cmd"><code>codex plugin marketplace add rajnandan1/ken</code><button type="button" class="copy" data-copy="codex plugin marketplace add rajnandan1/ken">Copy</button></div><div class="cmd"><code>codex plugin add ken@ken</code><button type="button" class="copy" data-copy="codex plugin add ken@ken">Copy</button></div><p>From a local clone: <code>codex plugin marketplace add /path/to/ken</code>, then <code>codex plugin add ken@ken</code>.</p></div>
       <div class="host"><h3>GitHub Copilot CLI</h3><div class="cmd"><code>copilot plugin marketplace add rajnandan1/ken</code><button type="button" class="copy" data-copy="copilot plugin marketplace add rajnandan1/ken">Copy</button></div><div class="cmd"><code>copilot plugin install ken@ken</code><button type="button" class="copy" data-copy="copilot plugin install ken@ken">Copy</button></div></div>
       <div class="host"><h3>Grok Build</h3><div class="cmd"><code>grok plugin install rajnandan1/ken --trust</code><button type="button" class="copy" data-copy="grok plugin install rajnandan1/ken --trust">Copy</button></div><p>Then enable the plugin.</p></div>
-      <div class="host"><h3>Every other host</h3><p>Cursor, Windsurf, Cline, Copilot, Gemini CLI, OpenCode, pi, Hermes, Qoder, Kiro, Codex, and any agent that reads <code>AGENTS.md</code>: <a href="/hosts/">the hosts page</a> lists the files each one loads. MCP-only hosts use <a href="https://github.com/rajnandan1/ken/tree/main/ken-mcp">ken-mcp</a>.</p></div>
+      <div class="host"><h3>Every other host</h3><p>Cursor, Windsurf, Cline, Copilot, Gemini CLI, OpenCode, pi, Hermes, Qoder, Kiro, and any agent that reads <code>AGENTS.md</code>: <a href="/hosts/">the hosts page</a> lists the files each one loads. MCP-only hosts use <a href="https://github.com/rajnandan1/ken/tree/main/ken-mcp">ken-mcp</a>.</p></div>
     </div>
     <p class="node" data-verbatim="README.md">Node.js must be on your PATH for ken's lifecycle hooks. Without it the skills still work, but the session-start hook does not run, so ken's rules do not load until you run <code>/ken</code> in that session.</p>
     <div class="table"><table class="levels">
