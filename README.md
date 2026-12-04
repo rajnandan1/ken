@@ -129,10 +129,25 @@ until you run `/ken` in that session.
 From a local clone: `claude plugin marketplace add /path/to/ken` then
 `claude plugin install ken@ken`.
 
+### Codex
+
+```
+codex plugin marketplace add rajnandan1/ken
+```
+
+```
+codex plugin add ken@ken
+```
+
+The first command adds this repo as a plugin marketplace named `ken`. The
+second installs the `ken` plugin from that marketplace, which is what
+`ken@ken` means. From a local clone: `codex plugin marketplace add
+/path/to/ken` then `codex plugin add ken@ken`.
+
 ### Other hosts
 
 Cursor, Windsurf, Cline, Copilot, Gemini CLI, OpenCode, pi, Hermes, Qoder,
-Kiro, Grok, Codex, and any `AGENTS.md`-reading agent: see
+Kiro, Grok, and any `AGENTS.md`-reading agent: see
 [docs/agent-portability.md](docs/agent-portability.md). MCP-only hosts:
 [ken-mcp/](ken-mcp/).
 
