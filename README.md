@@ -139,9 +139,10 @@ codex plugin marketplace add rajnandan1/ken
 codex plugin add ken@ken
 ```
 
-The first command adds this repo as a plugin marketplace named `ken`. The
-second installs the `ken` plugin from that marketplace, which is what
-`ken@ken` means. From a local clone: `codex plugin marketplace add
+The first command adds the `rajnandan1/ken` GitHub repo as a plugin
+marketplace named `ken`. The second installs the plugin `ken` from that
+marketplace: `ken@ken` is the plugin name, `@`, then the marketplace name.
+From a local clone of the repo: `codex plugin marketplace add
 /path/to/ken` then `codex plugin add ken@ken`.
 
 ### Other hosts
