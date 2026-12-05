@@ -189,7 +189,7 @@ const md = (src, srcRel = 'README.md') => blocks(src.split('\n'), linker(srcRel)
 const LOGO = '<svg class="logo" viewBox="0 0 256 256" aria-hidden="true"><rect width="256" height="256" rx="16"/><path d="M58 38H98V138H118V118H138V98H158V78H198V98H178V118H158V138H138V158H158V178H178V198H198V218H158V198H138V178H118V158H98V218H58Z"/></svg>';
 
 const NAV = [
-  ['/#game', 'The game'],
+  ['/#game', 'Example'],
   ['/#rules', 'Rules'],
   ['/provenance/', 'Provenance'],
   ['/benchmarks/', 'Benchmarks'],

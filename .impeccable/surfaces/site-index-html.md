@@ -19,7 +19,7 @@ OWN-WORLD: A printed scoresheet. Sage-tinted form paper (sage-50), every rule, h
 
 STORY: The visitor sees the same ticket played twice, believes ken changes agent behavior because every number links to its result file, copies the install command for their host, then reads the loop, the rules, the provenance and the results.
 
-FIRST VIEWPORT: Top strip: pixel-k logo, name, nav. Left edge: full-height evaluation bar, 6 of 6 against 0 of 6. No header field band (the user removed it); phones show the evaluation bar as a thin six-cell strip above the headline. Headline "Three patches. Then a rewrite." near 100px. One-line offer. Move table rows 1 to 4, row 4 split ?? and !. Row 5, "Your move": the install command with host tabs and Copy, inside 900px.
+FIRST VIEWPORT: Top strip: pixel-k logo, name, nav. Left edge: full-height evaluation bar, 6 of 6 against 0 of 6. No header field band (the user removed it); phones show the evaluation bar as a thin six-cell strip above the headline. Headline "Ken Thompson's coding rules for your AI agent." near 100px. One-line offer. Move table rows 1 to 4, row 4 split ?? and !. Row 5, "Install": the install command with host tabs and Copy, inside 900px.
 
 FORM: Annotated game (computer-chess game review on a printed scoresheet), position 5 of 7 on the ordered list, seed:46c9ec6c58360ef0. Signature interaction: step through the game with the arrow keys or back and next buttons; each move shows its real code and a written note. Motion grammar: a step slides the row highlight and lands its annotation; nothing else moves.
 

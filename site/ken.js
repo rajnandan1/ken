@@ -67,7 +67,7 @@
       note.hidden = !on;
       note.classList.toggle('landed', on && step === last);
     }
-    status.textContent = 'Move ' + step + ' of ' + last;
+    status.textContent = 'Step ' + step + ' of ' + last;
     prev.disabled = step === 1;
     next.disabled = step === last;
     if (animate) {
