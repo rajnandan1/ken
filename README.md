@@ -142,8 +142,9 @@ codex plugin add ken@ken
 The first command adds the `rajnandan1/ken` GitHub repo as a plugin
 marketplace named `ken`. The second installs the plugin `ken` from that
 marketplace: `ken@ken` is the plugin name, `@`, then the marketplace name.
-From a local clone of the repo: `codex plugin marketplace add
-/path/to/ken` then `codex plugin add ken@ken`.
+Then start a new Codex session and trust ken's hooks when Codex asks (you can
+also review them with `/hooks`). Codex does not run a plugin's hooks until you
+trust them, and ken loads its rules through a hook.
 
 ### Other hosts
 
