@@ -196,7 +196,7 @@ A form-paper palette taken from one Sage ramp (50 #EBFDE8, 100 #DEF2DB, 200 #CAD
 - **Sage Paper** (sage-50, var(--paper)): the page ground and the fill of tabs, command lines and tables.
 - **Sage Ink** (sage-900, var(--ink)): body text, headings, the install and copy buttons, the six cells of the evaluation bar, and the footer ground.
 - **Pencil Sage** (sage-600, var(--muted)): secondary text: the planted-move label, moves both arms share, pane notes, lines of code outside the current fix.
-- **Row Sage** (sage-200, var(--tint)): the current-move highlight, the "Your move" row, the highlighted code line, inline-code borders, and the light column dividers inside tables.
+- **Row Sage** (sage-200, var(--tint)): the current-move highlight, the install row, the highlighted code line, inline-code borders, and the light column dividers inside tables.
 - **Soft Sage** (sage-100, var(--tint-soft)): inline-code fill, pane headers, blockquotes, the limits note, the pager hover and the closing install section.
 - **Board White** (board-white): the code surfaces only (the replay board and prose code blocks), so code sits on a whiter sheet than the paper. It has no custom property; the build writes it as a literal.
 
@@ -235,9 +235,9 @@ The landing first viewport is a two-column grid: a 48px evaluation bar, then the
 
 Cells pad 7 to 10px vertically and 14px horizontally. Tables scroll inside their frame rather than overflow the page.
 
-On screens wider than 720px and at most 860px tall, rows 1 to 3 of the move table (the planted fixes) fold into one "1–3 Three planted fixes" row, so the install row stays in the first viewport. The landing has no header fields band above the headline.
+On screens wider than 720px and at most 860px tall, rows 1 to 3 of the move table (the three old fixes the benchmark planted) fold into one "1–3 The function already has three old fixes" row, so the install row stays in the first viewport. The landing has no header fields band above the headline.
 
-Breakpoints: at 980px the nav wraps to its own row and two-column grids (replay, miss, hosts) stack. At 720px the evaluation bar becomes a 10px horizontal strip of six cells above the headline, with its labels hidden; the strip drops the in-page nav links (The game, Rules); and the move table and sources table turn each row into a stacked card, with the column header repeated as a small label inside the cell.
+Breakpoints: at 980px the nav wraps to its own row and two-column grids (replay, miss, hosts) stack. At 720px the evaluation bar becomes a 10px horizontal strip of six cells above the headline, with its labels hidden; the strip drops the in-page nav links (Example, Rules); and the move table and sources table turn each row into a stacked card, with the column header repeated as a small label inside the cell.
 
 ## Elevation & Depth
 
@@ -274,11 +274,11 @@ Every corner is square (0px). Frames are rectangles closed by rules; tabs, comma
 - **Verdicts:** KEEP is Board Sage weight 800; REVERT is Annotator's Red weight 800, also inside headings.
 
 ### Navigation
-- **Strip:** the logo square, the lowercase name "ken" at 26px weight 800, then uppercase label links at 15px in Board Sage. Hover and the current page turn the link Ink with a red underline. The Install button closes the row. On phones the nav takes its own row and drops the in-page links (The game, Rules).
+- **Strip:** the logo square, the lowercase name "ken" at 26px weight 800, then uppercase label links at 15px in Board Sage. Hover and the current page turn the link Ink with a red underline. The Install button closes the row. On phones the nav takes its own row and drops the in-page links (Example, Rules).
 - **Pager (docs rounds):** two cells in a 2px Board Sage frame, divided by a 1px rule, with a small uppercase Board Sage direction label above each title. Hover fills the cell Soft Sage.
 
 ### Annotation mark (signature)
-The symbol (?? ? ! !!) at 26px weight 900, width 62%, followed by its word in uppercase label type at 12px. Red for ?? and ?, Board Sage for ! and !!. The neutral "planted" variant is a Pencil Sage label in a 1px frame, without a symbol. Large instances set the symbol at 64px. When a move is selected with Back, Next or a click, its mark lands: it scales from 1.25 to 1 and fades in from 40% over 240ms on the ease-out curve. Steps taken with the arrow keys do not animate.
+The symbol (?? ? ! !!) at 26px weight 900, width 62%, followed by its word in uppercase label type at 12px. Red for ?? and ?, Board Sage for ! and !!. The neutral "old fix" variant is a Pencil Sage label in a 1px frame, without a symbol. Large instances set the symbol at 64px. When a move is selected with Back, Next or a click, its mark lands: it scales from 1.25 to 1 and fades in from 40% over 240ms on the ease-out curve. Steps taken with the arrow keys do not animate.
 
 ### Evaluation bar (landing signature)
 The evaluation bar is a 48px Board Sage field, framed in 2px Sage Ink, holding six Sage Ink cells split by 2px Board Sage gaps, with vertical labels at each end, capped at calc(100svh - 114px). On phones it turns into a 10px horizontal strip of the same six cells above the headline, without labels. It belongs to the landing's first viewport; other surfaces do not copy it.
@@ -294,7 +294,7 @@ Sage Ink ground under a 3px Board Sage rule, with the inverted logo, the tagline
 ### Do:
 - **Do** draw every frame, header band and section rule in Board Sage, at 3px for page rules, 2px for frames and 1px for rows.
 - **Do** keep every corner square (0px) and every surface flat.
-- **Do** put a word next to every annotation symbol: "?? blunder", "! good move", "? mistake".
+- **Do** put a word next to every annotation symbol: "?? fourth patch", "! rewrite", "? mistake".
 - **Do** set code, commands, run ids and dates in JetBrains Mono with ligatures off.
 - **Do** keep docs prose at 17px, line-height 1.62 and 72ch, and let only tables and code blocks run the full sheet width.
 - **Do** use the 3px Annotator's Red outline with a 2px offset for every focus state.
